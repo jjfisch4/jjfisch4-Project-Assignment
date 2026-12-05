@@ -169,10 +169,6 @@ footer a {
     color: #e4b13a;
 }
 
-/* ==========================================================
-   INNER PAGES (about.html, shirt1.html, ...)
-   ========================================================== */
-
 nav a.current {
     background-color: #e4b13a;
     color: #040316;
@@ -183,7 +179,6 @@ nav a.current {
     font-style: italic;
 }
 
-/* Text + image side by side */
 .split {
     display: flex;
     flex-wrap: wrap;
@@ -215,7 +210,6 @@ nav a.current {
     margin: 6px 0 0 0;
 }
 
-/* Photo gallery */
 .gallery {
     display: flex;
     flex-wrap: wrap;
@@ -233,7 +227,6 @@ nav a.current {
     object-fit: cover;
 }
 
-/* Quick facts box */
 .facts {
     background-color: #ffffff;
     border: 2px solid #4a4e6d;
@@ -245,7 +238,6 @@ nav a.current {
     margin: 10px 0;
 }
 
-/* Steps */
 .steps {
     background-color: #ffffff;
     border: 2px solid #4a4e6d;
@@ -256,7 +248,6 @@ nav a.current {
     margin: 12px 0;
 }
 
-/* Table */
 .table-wrap {
     overflow-x: auto;
 }
@@ -302,7 +293,6 @@ main a.button {
     margin-top: 40px;
 }
 
-/* Responsive embedded video */
 .video {
     position: relative;
     width: 100%;
@@ -320,4 +310,11 @@ main a.button {
     width: 100%;
     height: 100%;
     border: 0;
+}
+
+video {
+    display: block;
+    max-width: 100%;
+    border: 3px solid #e4b13a;
+    background-color: #040316;
 }
